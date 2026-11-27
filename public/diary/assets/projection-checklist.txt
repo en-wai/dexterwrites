@@ -1,0 +1,10 @@
+DEXTERSDIARY · PROJECTION CHECKLIST
+
+1. State the decision the map supports. Are you comparing area, angle, distance, or direction?
+2. Record your source CRS and datum before transforming coordinates.
+3. Pick a display projection appropriate for the spatial extent and task.
+4. For area comparisons, use a suitable equal-area projection or an ellipsoidal calculation.
+5. Check a known feature or a test cell against a second method.
+6. Report the projection, units, data source and material limitations.
+
+Companion article: When a map tells the wrong story.
